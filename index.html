@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Слот-баттлер: прототип</title>
+  <script type="module" crossorigin src="./assets/index-CMbG3L8q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-hRj_csOC.css">
+</head>
+<body>
+<div id="stage"></div>
+<main id="ui">
+  <button id="path" aria-label="Спуск: карта глав"><b id="chapter"></b><span id="nodes"></span></button>
+  <button id="might" aria-label="Мощь: что это"><i>Мощь</i><b></b></button>
+  <div id="me"></div>
+  <section id="foe"><div class="bar"><div><i id="foeHp"></i></div><b id="foeNum"></b></div></section>
+  <section id="reels"></section>
+  <div id="readout" aria-live="polite"></div>
+  <button id="shelf" aria-label="Предметы и улучшения"></button>
+  <div id="act">
+    <button id="bonus" aria-label="Бонусы"></button>
+    <button id="spin" aria-label="Спин" title="Пробел"><img src="assets/img/spin.webp" alt=""><b></b></button>
+    <button id="auto" aria-pressed="false">Авто</button>
+  </div>
+  <section id="hero" aria-label="Твоё здоровье"><div class="bar"><div><i id="meHp"></i></div><b id="meNum"></b></div></section>
+  <footer id="bar">
+    <button id="menu" aria-label="Меню"><i></i><i></i><i></i></button>
+    <div id="coins"><i>Монеты</i><b></b></div>
+    <div id="souls"><i>Души</i><b></b></div>
+    <button id="speed"><i>Скорость</i><b></b></button>
+  </footer>
+</main>
+<div id="toast" role="status"></div>
+<div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="iris" hidden><p></p></div>
+</body>
+</html>
