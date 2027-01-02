@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Слот-баттлер: прототип</title>
-  <script type="module" crossorigin src="./assets/index-r3AZnwQa.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-8Ayb3Mzw.css">
+  <script type="module" crossorigin src="./assets/index-ZSVOQRUK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CF2kJnur.css">
 </head>
 <body>
 <div id="stage"></div>
@@ -15,7 +15,7 @@
   <button id="leave" aria-label="Покинуть бой" title="Покинуть бой"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3H4.5v18H13M10 12h11M16.5 7l5 5-5 5"/></svg></button>
   <button id="might" aria-label="Мощь: что это"><i>Мощь</i><b></b></button>
   <div id="me"></div>
-  <section id="foe"><div class="bar"><div><i id="foeHp"></i></div><b id="foeNum"></b></div></section>
+  <section id="foe"><div class="bar"><div><i id="foeHp"></i></div><b id="foeNum"></b></div><button id="rule" hidden></button></section>
   <section id="reels"></section>
   <div id="readout" aria-live="polite"></div>
   <div id="act">
@@ -36,13 +36,16 @@
 <div id="mapui" hidden>
   <button id="mapmenu" aria-label="Меню"><i></i><i></i><i></i></button>
   <button id="gear"></button>
+  <button id="lessonbtn">Туториал</button>
   <div id="purse"><div>Монеты<b></b></div><div>Души<b></b></div></div>
   <nav id="rail" aria-label="Этажи"></nav>
   <div id="trip"></div>
 </div>
 <div id="room" hidden></div>
+<div id="talk" hidden><div id="hole"></div><div id="ghost"></div><div id="say" role="dialog" aria-label="Гоусти" tabindex="-1"><h2>Гоусти</h2><p aria-live="polite"></p><button id="more">Дальше</button></div><button id="skip">Пропустить</button></div>
 <div id="toast" role="status"></div>
 <div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="film" hidden><video playsinline preload="auto"></video><button id="filmgo" hidden>Начать</button><button id="filmskip">Пропустить</button></div>
 <div id="iris" hidden><p></p></div>
 </body>
 </html>
